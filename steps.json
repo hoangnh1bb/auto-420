@@ -1,0 +1,10 @@
+{
+  "base_url": "https://admin.shopify.com/store/page-fly-dev-420/apps/pagefly",
+  "cycle_wait": [30, 120],
+  "steps": [
+    { "name": "Open Pages",    "goto": "/pages",    "scroll": { "down": 5, "up": 5 }, "wait_after": [4, 8] },
+    { "name": "Back to app",   "goto": "",          "wait_after": [4, 8] },
+    { "name": "Open Sections", "goto": "/sections", "scroll": { "down": 5, "up": 5 }, "wait_after": [4, 8] },
+    { "name": "Back to app",   "goto": "",          "wait_after": [4, 8] }
+  ]
+}
